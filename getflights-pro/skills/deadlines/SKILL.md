@@ -3,11 +3,11 @@ name: deadlines
 description: "Show your deadlines — everything due in the next two weeks, or one booking's"
 ---
 
-**Input:** the [booking reference the user gave, e.g. ABC123], written `<[booking reference>` below. If the request doesn't include one, ask for it before doing anything else.
+**Input:** the booking reference the user gave, e.g. ABC123, written `<booking reference>` below. It is optional: without one, do what the instructions below say for when no booking reference is given, and don't ask for it.
 
 Follow the `deadline-lookup` skill.
 
-If `<[booking reference>` is given, show every deadline and cancellation moment on that booking, done or
+If `<booking reference>` is given, show every deadline and cancellation moment on that booking, done or
 not, as in *Deadlines on one booking*. Otherwise show *Upcoming deadlines*: everything due
 within 14 days, overdue ones included.
 
