@@ -66,7 +66,7 @@ listed at the end.
 
 **You cannot buy tickets, or change or cancel a booking, here.** ChatGPT can hold a flight
 for up to 9 travellers as an option; buying the tickets is done in Getflights Pro.
-Existing bookings are read-only here: to make a change, contact your Getflights agent or
+Existing bookings are read-only here: to make a change, ask your Getflights contact or
 use the Getflights Pro site.
 
 **You see only your own bookings.** Access matches your Getflights Pro account exactly.
@@ -92,4 +92,4 @@ what you ask.
 
 ## Help
 
-Questions, or something not working? Contact your Getflights agent.
+Questions, or something not working? Ask your Getflights contact.
